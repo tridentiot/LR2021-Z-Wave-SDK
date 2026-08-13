@@ -1,1 +1,1 @@
-# LR2021-Z-Wave-SDK
+# Develop Z-Wave/Z-Wave Long Range Application with LR2021
