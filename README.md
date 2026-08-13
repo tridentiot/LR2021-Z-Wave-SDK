@@ -1,4 +1,4 @@
-# Develop Z-Wave/Z-Wave Long Range Application with LR2021
+# Develop Z-Wave applications with LR2021
 # What is Z-Wave
 Virtual FAE
 blurb blurb blurb
