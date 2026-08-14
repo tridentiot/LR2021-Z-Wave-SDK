@@ -39,9 +39,11 @@ For the VSCode extension: https://marketplace.visualstudio.com/items?itemName=Tr
 # Use Cases
 The power of the LR2021 chipset is its multi-protocol capability. 
 
-Gateways: Bridge Z-Wave devices to a LoRa network or vice versa. (Link to white paper or app note)
-Camera: Add additional utlity to camera but connecting them locally to a Z-Wave network for notification and including in automation sequence. The addition of a LoRa radio provides a secondary notification path to WiFi in the event WiFi is unavailabe. (link to white paper) 
-Simplify multi protocol/multisky application: Build once deploy many. THIS IS ONLY VALID IF WE WANT TO COMMUNICATE ZIGBEE/MATTER ROADMAP.
+**Gateway**s: Bridge Z-Wave devices to a LoRa network or vice versa. (Link to white paper or app note)
+
+**Camera**: Add additional utlity to camera but connecting them locally to a Z-Wave network for notification and including in automation sequence. The addition of a LoRa radio provides a secondary notification path to WiFi in the event WiFi is unavailabe. (link to white paper) 
+
+**Simplify multi protocol/multisky application**: Build once deploy many. THIS IS ONLY VALID IF WE WANT TO COMMUNICATE ZIGBEE/MATTER ROADMAP.
 
 **© Trident IoT - All rights reserved.**
 
