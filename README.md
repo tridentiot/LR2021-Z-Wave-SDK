@@ -28,13 +28,6 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 # Range vs Data Rates
 <img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
 
-# Use Cases
-The power of the LR2021 chipset is its multi-protocol capability.
-
-Gateways:
-Backup channel applications: Cameras
-Simplify multi protocol/multisky application- locks
-
 # What is ElCap™
 ElCap is a cross platform, lighweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begin. Available as CLI tool or with VSCode extension this tool enables you to create new project, configure and debug your project much faster than any other tool on the market today. 
 Within ElCap you can also launch additional Trident application like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool.
@@ -43,6 +36,12 @@ To download ElCap: https://github.com/tridentiot/elcap
 
 For the VSCode extension: https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot
 
+# Use Cases
+The power of the LR2021 chipset is its multi-protocol capability. 
+
+Gateways: Bridge Z-Wave devices to a LoRa network or vice versa. (Link to white paper or app note)
+Camera: Add additional utlity to camera but connecting them locally to a Z-Wave network for notification and including in automation sequence. The addition of a LoRa radio provides a secondary notification path to WiFi in the event WiFi is unavailabe. (link to white paper) 
+Simplify multi protocol/multisky application: Build once deploy many. THIS IS ONLY VALID IF WE WANT TO COMMUNICATE ZIGBEE/MATTER ROADMAP.
 
 **© Trident IoT - All rights reserved.**
 
