@@ -25,7 +25,7 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 
 **Certification removes integration risk**: Because interoperability is enforced by a mandatory certification program rather than left to chance, a certified Z-Wave module from any vendor is guaranteed to work with any other certified controller or device. This shifts multi-vendor interoperability testing off your team's plate.
 
-# Range vs Data Rate
+# Range vs Data Rates
 <img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
 
 # Use Cases
