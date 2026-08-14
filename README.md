@@ -15,15 +15,15 @@ Trident Iot offers an AI enabled Virtual Field Application Engineer application 
 # Why use Z-Wave
 The practical case for Z-Wave comes down to four things that matter at the firmware and hardware level.
 
-Ecosystem maturity and compatibility guarantees: Z-Wave has over two decades of deployment history and thousands of certified products in market. New silicon generations maintain backward and forward compatibility with existing deployed networks, which reduces the risk of stranding customers on obsolete hardware, a real concern with faster-moving standards.
+**Ecosystem maturity and compatibility guarantees**: Z-Wave has over two decades of deployment history and thousands of certified products in market. New silicon generations maintain backward and forward compatibility with existing deployed networks, which reduces the risk of stranding customers on obsolete hardware, a real concern with faster-moving standards.
 
-Security is in the spec, not bolted on: S2's mandatory encryption and key exchange means you inherit a vetted security model instead of designing and validating your own, which cuts both development time and audit risk.
+**Security is in the spec, not bolted on**: S2's mandatory encryption and key exchange means you inherit a vetted security model instead of designing and validating your own, which cuts both development time and audit risk.
 
-Power budget: Z-Wave was designed from the outset for battery-powered sensors with multi-year lifespans. Sleeping-node support and low duty-cycle RF operation mean you can hit low microamp sleep currents, which matters when a product spec calls for a coin-cell battery lasting years, not months.
+**Power budget**: Z-Wave was designed from the outset for battery-powered sensors with multi-year lifespans. Sleeping-node support and low duty-cycle RF operation mean you can hit low microamp sleep currents, which matters when a product spec calls for a coin-cell battery lasting years, not months.
 
-Interference and range: Operating below 1 GHz avoids the noise floor of 2.4 GHz networks, and RF at these frequencies propagates farther and penetrates walls better than 2.4 GHz alternatives. That translates into fewer repeaters needed for whole-home or whole-building coverage.
+**Interference and range**: Operating below 1 GHz avoids the noise floor of 2.4 GHz networks, and RF at these frequencies propagates farther and penetrates walls better than 2.4 GHz alternatives. That translates into fewer repeaters needed for whole-home or whole-building coverage.
 
-Certification removes integration risk: Because interoperability is enforced by a mandatory certification program rather than left to chance, a certified Z-Wave module from any vendor is guaranteed to work with any other certified controller or device. This shifts multi-vendor interoperability testing off your team's plate.
+**Certification removes integration risk**: Because interoperability is enforced by a mandatory certification program rather than left to chance, a certified Z-Wave module from any vendor is guaranteed to work with any other certified controller or device. This shifts multi-vendor interoperability testing off your team's plate.
 
 # Range vs Data Rate
 <img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
@@ -35,9 +35,9 @@ ElCap is a cross platform, lighweight developer platform from Trident IoT. This 
 Within ElCap you can also launch additional Trident application like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool.
 
 To download ElCap go here: <link to elcap github>
+Get the VSCode extension here: 
 
 
-
-© Trident IoT - All rights reserved.
+**© Trident IoT - All rights reserved.**
 
 Learn more at www.tridentiot.com
