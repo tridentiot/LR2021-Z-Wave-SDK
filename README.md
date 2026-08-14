@@ -34,8 +34,9 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 ElCap is a cross platform, lighweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begin. Available as CLI tool or with VSCode extension this tool enables you to create new project, configure and debug your project much faster than any other tool on the market today. 
 Within ElCap you can also launch additional Trident application like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool.
 
-To download ElCap go here: <link to elcap github>
-Get the VSCode extension here: 
+To download ElCap go here: https://github.com/tridentiot/elcap
+
+Get the VSCode extension here: https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot
 
 
 **© Trident IoT - All rights reserved.**
