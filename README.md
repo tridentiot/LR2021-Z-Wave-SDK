@@ -2,7 +2,9 @@
 # What is Z-Wave
 Z-Wave is a low-power, sub-1 GHz wireless communication protocol purpose-built for control and monitoring applications in smart home, commercial, and industrial IoT devices. It operates in the license-free ISM band (908.42 MHz in the US, 868.42 MHz in the EU, with region-specific frequencies elsewhere), which keeps it clear of the congestion in the 2.4 GHz spectrum shared by Wi-Fi, Bluetooth, and Zigbee.
 
-At the network layer, Z-Wave uses a mesh topology: every mains-powered, "listening" node can act as a repeater, relaying messages on behalf of other devices and giving the network self-healing properties if a node drops out or a path is obstructed. A classic Z-Wave network supports up to 232 nodes. Z-Wave Long Range (Z-Wave LR), added in more recent spec revisions, switches to a star topology with direct-to-gateway communication, extends range to roughly 1 mile (line of sight), and raises the addressable node count into the thousands, making it viable for larger installations like multi-family housing or agricultural sites.
+At the network layer, Z-Wave uses a mesh topology: every mains-powered, "listening" node can act as a repeater, relaying messages on behalf of other devices and giving the network self-healing properties if a node drops out or a path is obstructed. A classic Z-Wave network supports up to 232 nodes. 
+
+Z-Wave Long Range (Z-Wave LR), added in more recent spec revisions, switches to a star topology with direct-to-gateway communication, extends range to roughly 1 mile (line of sight), and raises the addressable node count up to 4000, making it viable for larger installations like multi-family housing or agricultural sites.
 
 Security is handled through the S2 framework, which uses Elliptic Curve Diffie-Hellman (ECDH) key exchange and AES-128 CCM encryption, and has been mandatory for new device certifications since 2017. Provisioning is simplified through SmartStart, which allows devices to join a network automatically via a scanned QR code or DSK, without manual pairing steps.
 
@@ -23,7 +25,10 @@ Interference and range: Operating below 1 GHz avoids the noise floor of 2.4 GHz 
 
 Certification removes integration risk: Because interoperability is enforced by a mandatory certification program rather than left to chance, a certified Z-Wave module from any vendor is guaranteed to work with any other certified controller or device. This shifts multi-vendor interoperability testing off your team's plate.
 
-#Use Cases
+# Range vs Data Rate
+<img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
+
+# Use Cases
 
 # What is ElCap™
 ElCap is a cross platform, lighweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begin. Available as CLI tool or with VSCode extension this tool enables you to create new project, configure and debug your project much faster than any other tool on the market today. 
