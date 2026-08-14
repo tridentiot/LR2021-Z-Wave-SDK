@@ -29,8 +29,8 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 <img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
 
 # What is ElCap™
-ElCap is a cross platform, lighweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begin. Available as CLI tool or with VSCode extension this tool enables you to create new project, configure and debug your project much faster than any other tool on the market today. 
-Within ElCap you can also launch additional Trident application like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool.
+ElCap is a cross platform, lightweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begins. Available as CLI tool or throught a VSCode extension, this tool enables you to create new projects, configure and debug them much faster than any other tool on the market today. 
+Within ElCap you can also launch additional Trident applications like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool.
 
 To download ElCap: https://github.com/tridentiot/elcap
 
