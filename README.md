@@ -29,6 +29,11 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 <img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
 
 # Use Cases
+The power of the LR2021 chipset is its multi-protocol capability.
+
+Gateways:
+Backup channel applications: Cameras
+Simplify multi protocol/multisky application- locks
 
 # What is ElCap™
 ElCap is a cross platform, lighweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begin. Available as CLI tool or with VSCode extension this tool enables you to create new project, configure and debug your project much faster than any other tool on the market today. 
