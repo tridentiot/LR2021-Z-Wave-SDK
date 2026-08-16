@@ -10,7 +10,8 @@ Security is handled through the S2 framework, which uses Elliptic Curve Diffie-H
 
 Z-Wave is governed as an open standard, currently stewarded by the Z-Wave Alliance, and every device bearing the Z-Wave mark is required to be tested and certified for interoperability. The LR2021 transceiver and associated SDK are certified by the Alliance, requiring Product Developers to only certify the final application. 
 
-Trident Iot offers an AI enabled Virtual Field Application Engineer application available here **https://vfae.tridentiot.com/** . This tool was developed to provide highly accurate, detailed answers to Z-Wave protocol and application specific questions.
+Trident Iot offers an AI enabled Virtual Field Application Engineer application available here **[VFAE](https://vfae.tridentiot.com/)**. 
+This tool was developed to provide highly accurate, detailed answers to Z-Wave protocol and application specific questions.
 
 # Why use Z-Wave
 The practical case for Z-Wave comes down to four things that matter at the firmware and hardware level.
@@ -39,9 +40,9 @@ Create new projects, configure and debug them quickly and easily so you can spen
 
 Within ElCap you can also launch additional Trident applications like the SmartSniffer™. A multi-protocol over the air wireless capture and decoding tool. No more guess what is happening over the air.
 
-**To download ElCap**: https://github.com/tridentiot/elcap
+**To download ElCap**: [ElCap Github](https://github.com/tridentiot/elcap)
 
-**For the VSCode extension**: https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot
+**For the VSCode extension**: [VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
 
 # Use Cases
 The power of the LR2021 chipset is its multi-protocol capability. 
