@@ -11,4 +11,4 @@ In order to review Your Report (the terms “You” and “Yours” include your
 
 As such, by submitting Your Report to Trident, You agree that You have the right to do so, and You grant to Trident the rights to use the Report for purposes related to security vulnerability analysis, testing, correction, patching, reporting and any other related purpose or function.
 
-By submitting Your Report, You further agree that Trident's Privacy Policy applies to all related communications.
+By submitting Your Report, You further agree that Trident's [Privacy Policy](https://tridentiot.com/privacy-policy/) applies to all related communications.
