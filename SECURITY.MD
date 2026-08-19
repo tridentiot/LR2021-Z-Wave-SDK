@@ -1,11 +1,11 @@
 # Report potential product security vulnerabilities
 
-Trident places a high priority on security, and our Product Security Incident Response Team (PSIRT) is committed to rapidly addressing potential security vulnerabilities affecting our products. 
-If you wish to report potential security vulnerabilities regarding our products, please do not report them through public GitHub issues. 
+Trident places a high priority on security, and our Security Incident Response Team (SIRT) is committed to rapidly addressing potential security vulnerabilities affecting our products. 
+If you wish to report potential security vulnerabilities regarding our products, you can do so easily and securely at this link git hub link. 
 
-Instead, we encourage you to report them to our PSIRT following the process described at: (web link here)
+You can find the details of our response strategy here (web link here)
 
-**IMPORTANT - READ CAREFULLY**:
+**IMPORTANT - PLEASE READ **:
 Trident IoT takes all potential security vulnerability reports seriously. 
 In order to review Your Report (the terms “You” and “Yours” include your employer, and all affiliates, subsidiaries and related persons or entities) and take actions as deemed appropriate, Trident requires that we have the rights and Your permission to do so.
 
