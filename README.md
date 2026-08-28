@@ -44,14 +44,17 @@ Within ElCap you can also launch additional Trident applications like the SmartS
 
 **For the VSCode extension**: [VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
 
+**SDK Application Information **: [Linux Platform Support](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
+
 # Use Cases
-The power of the LR2021 chipset is its multi-protocol capability. 
+At the core of the LR2021 is its flexibility and breadth of modulation support. LR2021 covers every modulation scheme a consumer or industrial deployment might need - Z-Wave, LoRaWAN, Amazon Sidewalk, Wi-Sun FSK, FLRC, FSK, OOK, O-QPSK, and LR-FHSS spanning terrestrial and non-terrestrial network (NTN) links, sub-GHz, 2.4 GHz ISM, and licensed S-band radio.
 
-**Gateway**s: Bridge Z-Wave devices to a LoRa network or vice versa. (Link to white paper or app note)
+**Gateway**s: ZWLR's 1.5-mile range eliminates the need for repeaters in access-critical applications like smart locks, deadbolts, keypads, and door/window sensors. In case of alarm panels, multi-protocol enables bridging betwee Z-Wave devices to LoRaWAN network, or vice versa extending coverage. 
 
-**Camera**: Add additional utlity to camera but connecting them locally to a Z-Wave network for notification and including in automation sequence. The addition of a LoRa radio provides a secondary notification path to WiFi in the event WiFi is unavailabe. (link to white paper) 
+**Camera**: Cameras also gain new utility here: connecting them locally to a Z-Wave network lets them trigger notifications and participate in home automation sequences. An onboard LoRa radio adds a secondary notification path that stays live even when Wi-Fi goes down, and FLRC enables short-burst video transmission at 2.6 Mbps for fast event clips. 
 
-**Simplify multi protocol/multisky application**: Build once deploy many. DO WE MENTION ZIGBEE/MATTER/FLRC ROADMAP.
+**Multi-Dwelling Units & Building Management**: A single LR2021 hub, running in ZWLR configuration, can cover a 200-unit building at a 1.5-mile range with a 4,000-node network with no repeaters required. Adding LoRaWAN on that same hub extends coverage to outdoor sensors and connected parking or energy-management systems, giving property managers centralized visibility across the whole site.
+
 
  **© Trident IoT - All rights reserved.**
 
