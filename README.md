@@ -44,7 +44,7 @@ Within ElCap you can also launch additional Trident applications like the SmartS
 
 **For the VSCode extension**: [VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
 
-**SDK Application Information **: [Linux Platform Support](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
+**SDK Application Information**: [Linux Platform Support](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
 
 # Use Cases
 At the core of the LR2021 is its flexibility and breadth of modulation support. LR2021 covers every modulation scheme a consumer or industrial deployment might need - Z-Wave, LoRaWAN, Amazon Sidewalk, Wi-Sun FSK, FLRC, FSK, OOK, O-QPSK, and LR-FHSS spanning terrestrial and non-terrestrial network (NTN) links, sub-GHz, 2.4 GHz ISM, and licensed S-band radio.
