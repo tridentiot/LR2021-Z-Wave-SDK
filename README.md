@@ -47,13 +47,15 @@ Within ElCap you can also launch additional Trident applications like the SmartS
 **Linux Platform Application**: [SDK Docs](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
 
 # Use Cases
-At the core of the LR2021 is its flexibility and breadth of modulation support. LR2021 covers every modulation scheme a consumer or industrial deployment might need - Z-Wave, LoRaWAN, Amazon Sidewalk, Wi-Sun FSK, FLRC, FSK, OOK, O-QPSK, and LR-FHSS spanning terrestrial and non-terrestrial network (NTN) links, sub-GHz, 2.4 GHz ISM, and licensed S-band radio.
+LR2021 is Semtech's multi-protocol wireless IC  supporting Z-Wave/Z-Wave LR (ZWLR), LoRaWAN, Amazon Sidewalk, and FLRC on a single, MCU-agnostic piece of silicon. That means the same hub design can be adapted across smart security, water management, multi-dwelling buildings, climate control, smart home, and connected health without a redesign for every new application.
 
-**Gateway**s: ZWLR's 1.5-mile range eliminates the need for repeaters in access-critical applications like smart locks, deadbolts, keypads, and door/window sensors. In case of alarm panels, multi-protocol enables bridging betwee Z-Wave devices to LoRaWAN network, or vice versa extending coverage. 
+**Security and Smart Home Gateway**s: ZWLR's 1.5-mile range eliminates the need for repeaters in access-critical applications like smart locks, deadbolts, keypads, flood detection/management and door/window sensors. In case of alarm panels, or Smart Home gateways, multi-protocol enables bridging between Z-Wave devices to LoRaWAN network, or vice versa extending coverage. 
 
-**Camera**: Cameras also gain new utility here: connecting them locally to a Z-Wave network lets them trigger notifications and participate in home automation sequences. An onboard LoRa radio adds a secondary notification path that stays live even when Wi-Fi goes down, and FLRC enables short-burst video transmission at 2.6 Mbps for fast event clips. 
+**Cameras**: Cameras also gain new utility here: connecting them locally to a Z-Wave network lets them trigger notifications and participate in home automation sequences. An onboard LoRa radio adds a secondary notification path that stays live even when Wi-Fi goes down, add FLRC to enable short-burst video transmission at 2.6 Mbps for fast event clips. 
 
-**Multi-Dwelling Units & Building Management**: A single LR2021 hub, running in ZWLR configuration, can cover a 200-unit building at a 1.5-mile range with a 4,000-node network with no repeaters required. Adding LoRaWAN on that same hub extends coverage to outdoor sensors and connected parking or energy-management systems, giving property managers centralized visibility across the whole site.
+**Multi-Dwelling Units & Building Management**: A single LR2021 hub, running in ZWLR configuration, can cover a 200-unit building at a 1.5-mile range with up to 4,000-nodes without the need for repeaters. Adding LoRaWAN on that same hub extends range even further for building-to-building connections, connected parking or energy-management systems.
+
+**Connected Health**  As aging in place becomes more common, the distinction between smart home functionality and traditional personal emergency response is fading. Multi-protocol support allows a device to connect via Z-Wave to millions of existing smart home and security systems, while LoRa and Sidewalk extend coverage beyond the home.
 
 
  **© Trident IoT - All rights reserved.**
