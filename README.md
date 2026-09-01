@@ -44,7 +44,7 @@ Within ElCap you can also launch additional Trident applications like the SmartS
 
 **For the VSCode extension**: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
 
-**Linux Platform Application**: [SDK Docs](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
+**Linux Platform Application**: [SDK Docs](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html)
 
 # Use Cases
 LR2021 is Semtech's multi-protocol wireless IC  supporting Z-Wave/Z-Wave LR (ZWLR), LoRaWAN, Amazon Sidewalk, and FLRC on a single, MCU-agnostic piece of silicon. That means the same hub design can be adapted across smart security, water management, multi-dwelling buildings, climate control, smart home, and connected health without a redesign for every new application.
