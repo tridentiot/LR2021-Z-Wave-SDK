@@ -42,7 +42,7 @@ Within ElCap you can also launch additional Trident applications like the SmartS
 
 **To download ElCap**: [ElCap Github](https://github.com/tridentiot/elcap)
 
-**For the VSCode extension**: [VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
+**For the VSCode extension**: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TridentIoT.trident-iot)
 
 **Linux Platform Application**: [SDK Docs](https://tridentiot.github.io/tridentiot-sdk-docs/v2026.06.xx/z-wave/linux_platform.html#linux_applications)
 
