@@ -27,7 +27,8 @@ The practical case for Z-Wave comes down to four things that matter at the firmw
 **Certification removes integration risk**: Because interoperability is enforced by a mandatory certification program, a certified Z-Wave device from any vendor is guaranteed to work with any other certified controller or device. This shifts multi-vendor interoperability testing off your team's plate.
 
 # Range vs Data Rates
-<img width="1533" height="1026" alt="range v rates" src="https://github.com/user-attachments/assets/7dab2649-2bcb-4b86-b5bd-9f9ac224ea73" />
+<img width="3000" height="1917" alt="LoRa-protocol performance-Diagram (1)" src="https://github.com/user-attachments/assets/563a3034-fbc7-4a31-99f6-00449ef6b2e5" />
+
 
 # What is ElCap™
 ElCap is a cross platform, multi-protocol, multi-device, lightweight developer platform from Trident IoT. This is where your developer journey with the LR2021 and Z-Wave begins. 
